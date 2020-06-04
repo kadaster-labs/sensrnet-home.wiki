@@ -1,4 +1,4 @@
-## SensorNet team
+# The SensRNet Team
 
 #### **Team Doelstellingen 4 juni t/m 17 juni 2020**
 * Realiseren in de Registratie Node:
