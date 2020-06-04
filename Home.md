@@ -1,5 +1,9 @@
 # The SensRNet Team
 
+<img src="images/SensRNet-logo.png" width="300" align="right">
+
+SensRNet - The Dutch National Sensor Registry Network
+
 #### **Team Doelstellingen 4 juni t/m 17 juni 2020**
 * Realiseren in de Registratie Node:
   * Registreren sensor
