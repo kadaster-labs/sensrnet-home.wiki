@@ -1,7 +1,4 @@
 # The SensRNet Team
-
-[SensRNet-logo](/images/SensRNet-logo.png)
-
 SensRNet - The Dutch National Sensor Registry Network
 
 #### **Team Doelstellingen 4 juni t/m 17 juni 2020**
