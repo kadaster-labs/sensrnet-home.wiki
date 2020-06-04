@@ -1,6 +1,6 @@
 # The SensRNet Team
 
-![SensRNet-logo](img src="images/SensRNet-logo.png" width="300" align="right")
+[SensRNet-logo](/images/SensRNet-logo.png)
 
 SensRNet - The Dutch National Sensor Registry Network
 
