@@ -1,5 +1,8 @@
+<img src="https://github.com/kadaster-labs/sensrnet-home/blob/master/images/SensRNet-logo.png" width="300" align="right">
+
 # The SensRNet Team
-SensRNet - The Dutch National Sensor Registry Network
+
+### SensRNet - The Dutch National Sensor Registry Network
 
 #### **Team Doelstellingen 4 juni t/m 17 juni 2020**
 * Realiseren in de Registratie Node:
