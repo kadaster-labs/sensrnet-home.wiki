@@ -8,3 +8,6 @@ SensRNet - The Dutch National Sensor Registry Network
   * Alle sensoren weergeven op de kaart
 * Realiseren in de Publishing Node:
   * 1e aanzet sync-component
+
+
+![](../sensrnet-home/images/SensRNet-logo.png)
