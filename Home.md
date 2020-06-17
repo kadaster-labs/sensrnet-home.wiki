@@ -12,5 +12,12 @@
 * Realiseren in de Publishing Node:
   * 1e aanzet sync-component
 
+#### **Team Doelstellingen 18 juni t/m 1 juli 2020**
+* Realiseren in de Publishing Node:
+  * Sync-component technisch werkend
+* Implementeren TLS protocol (https)
+* Realiseren functionaliteit in de Registratie Node:
+  * Update sensor
+  * Meerdere sensoren op dezelfde locatie
+  * (Update owner, nice-to-have)
 
-![](../sensrnet-home/images/SensRNet-logo.png)
