@@ -1,6 +1,6 @@
 # Team Page of the The SensRNet Team
 
-<img src="https://github.com/kadaster-labs/sensrnet-home/blob/master/images/SensRNet-logo.png" width="300" align="right">
+<img src="https://github.com/kadaster-labs/sensrnet-home/blob/master/images/SensRNet-logo.png" width="200" align="right">
 
 ### SensRNet - The Dutch National Sensor Registry Network
 > ### Team Doelstellingen (meest recente bovenaan)
