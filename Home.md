@@ -3,7 +3,7 @@
 <img src="https://github.com/kadaster-labs/sensrnet-home/blob/master/images/SensRNet-logo.png" width="300" align="right">
 
 ### SensRNet - The Dutch National Sensor Registry Network
-> teamdoelstellingen (meest recente bovenaan)
+> ### Team Doelstellingen (meest recente bovenaan)
 
 #### **Team Doelstellingen 18 juni t/m 1 juli 2020**
 * Realiseren in de Publishing Node:
