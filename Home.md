@@ -9,6 +9,7 @@
 * Realiseren in de Publishing Node:
   * Sync-component technisch werkend
 * Implementeren TLS protocol (https)
+  => *vanwege beperkingen in de omgeving kan het zijn dat hiervoor meer tijd nodig is*
 * Realiseren functionaliteit in de Registratie Node:
   * Update sensor
   * Meerdere sensoren op dezelfde locatie
