@@ -5,6 +5,15 @@
 ### SensRNet - The Dutch National Sensor Registry Network
 > ### Team Doelstellingen (meest recente bovenaan)
 
+#### **Team Doelstellingen 2 juli t/m 15 juli 2020**
+* Voorbereiden demonstratie en presentatie t.b.v. stakeholder presentatie 13 juli a.s.
+* Synchronisatie werkend (en getest) met 2 registratie nodes t.b.v. stakeholder presentatie 13 juli a.s.
+* Functionaliteiten in de Registratie Node:
+  * 3D-locatie (hoogte) sensoren
+  * Centrale viewer
+  * 'Spin'-functie alleen bij (ver) inzoomen
+  * Kleine visuele verbeteringen frontend t.b.v. demo op 13 juli
+
 #### **Team Doelstellingen 18 juni t/m 1 juli 2020**
 * Realiseren in de Publishing Node:
   * Sync-component technisch werkend
